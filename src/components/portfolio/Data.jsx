@@ -18,7 +18,7 @@ export const projectsData = [
       { label: 'OS', val: 'RHEL high-density simulation clusters' }
     ],
     tags: ['Python', 'Bash', 'RTL Verification', 'CI Pipelines', 'Linux'],
-    github: 'https://github.com/KhoaBui1993'
+    github: 'https://github.com/KhoaThanhBui'
   },
   {
     id: 2,
@@ -33,7 +33,7 @@ export const projectsData = [
       { label: 'Management', val: 'iDRAC/iLO & IPMI out-of-band monitoring' }
     ],
     tags: ['PXE Boot', 'Ansible', 'RHEL', 'iDRAC/iLO', 'OpenLDAP', 'REST APIs'],
-    github: 'https://github.com/KhoaBui1993'
+    github: 'https://github.com/KhoaThanhBui'
   },
   {
     id: 3,
@@ -48,7 +48,7 @@ export const projectsData = [
       { label: 'Integration', val: 'Automated Jira defect ticket generation' }
     ],
     tags: ['Python', 'PyQt', 'REST APIs', 'Firmware QA', 'Jira API', 'Firebase'],
-    github: 'https://github.com/KhoaBui1993'
+    github: 'https://github.com/KhoaThanhBui'
   },
   {
     id: 4,
@@ -63,7 +63,7 @@ export const projectsData = [
       { label: 'Hypervisor', val: 'Proxmox VE & Linux Containers (LXC)' }
     ],
     tags: ['Proxmox VE', 'KVM', 'Linux Containers', 'RAID (PERC/LSI)', 'NVMe/SAS'],
-    github: 'https://github.com/KhoaBui1993'
+    github: 'https://github.com/KhoaThanhBui'
   },
   {
     id: 5,
@@ -80,8 +80,8 @@ export const projectsData = [
       { label: 'DevOps', val: 'Multi-stage Docker, compose & GitHub Actions CI' }
     ],
     tags: ['Node.js', 'Express', 'MongoDB', 'Bootstrap 5.3', 'Jest', 'Docker'],
-    github: 'https://github.com/khoabui1993/TravelWebsite',
-    docs: 'https://github.com/khoabui1993/TravelWebsite#readme'
+    github: 'https://github.com/KhoaThanhBui/TravelWebsite',
+    docs: 'https://github.com/KhoaThanhBui/TravelWebsite#readme'
   }
 ];
 

@@ -121,7 +121,14 @@ const Header = () => {
               </a>
             </li>
           </ul>
-          <i className="uil uil-times nav__close" onClick={() => showMenu(false)}></i>
+          <button
+            type="button"
+            className="nav__close"
+            onClick={() => showMenu(false)}
+            aria-label="Close navigation menu"
+          >
+            <i className="uil uil-times"></i>
+          </button>
         </div>
 
         <div className="nav__actions">
@@ -135,9 +142,15 @@ const Header = () => {
             <i className={theme === 'dark' ? 'bx bx-sun' : 'bx bx-moon'}></i>
           </button>
 
-          <div className="nav__toggle" onClick={() => showMenu(!Toggle)}> 
+          <button
+            type="button"
+            className="nav__toggle"
+            onClick={() => showMenu(!Toggle)}
+            aria-label="Open navigation menu"
+            aria-expanded={Toggle}
+          >
             <i className="uil uil-apps"></i>
-          </div>
+          </button>
         </div>
       </nav>
     </header>

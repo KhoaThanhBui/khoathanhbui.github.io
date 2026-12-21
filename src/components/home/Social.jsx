@@ -4,7 +4,7 @@ const Social = () => {
   return (
     <div className='home__social'>
       <a 
-        href="https://www.linkedin.com/in/khoa-bui" 
+        href="https://www.linkedin.com/in/khoa-bui-7b7370212/" 
         className="home__social-icon" 
         target="_blank" 
         rel="noreferrer"
@@ -14,7 +14,7 @@ const Social = () => {
       </a>
       
       <a 
-        href="https://github.com/KhoaBui1993" 
+        href="https://github.com/KhoaThanhBui" 
         className="home__social-icon" 
         target="_blank" 
         rel="noreferrer"

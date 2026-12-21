@@ -1,7 +1,7 @@
 # 🚀 Khoa Bui — Personal Engineering Portfolio
 
-[![Live Site](https://img.shields.io/badge/Live_Site-khoabui1993.github.io-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://khoabui1993.github.io/)
-[![GitHub Pages](https://img.shields.io/badge/Deployment-GitHub_Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white)](https://khoabui1993.github.io/)
+[![Live Site](https://img.shields.io/badge/Live_Site-khoathanhbui.github.io-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://khoathanhbui.github.io/)
+[![GitHub Pages](https://img.shields.io/badge/Deployment-GitHub_Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white)](https://khoathanhbui.github.io/)
 [![React](https://img.shields.io/badge/React-18.2-61dafb?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
@@ -11,7 +11,7 @@ Professional engineering portfolio for **Khoa Bui**, highlighting experience in 
 
 ## 🌐 Live Demo
 
-Visit the production site: **[https://khoabui1993.github.io](https://khoabui1993.github.io)**
+Visit the production site: **[https://khoathanhbui.github.io](https://khoathanhbui.github.io)**
 
 ---
 
@@ -52,7 +52,7 @@ Visit the production site: **[https://khoabui1993.github.io](https://khoabui1993
 ## 📁 Project Structure
 
 ```text
-khoabui1993.github.io/
+khoathanhbui.github.io/
 ├── public/                 # Static assets & HTML template
 ├── src/
 │   ├── components/
@@ -80,8 +80,8 @@ khoabui1993.github.io/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/KhoaBui1993/khoabui1993.github.io.git
-cd khoabui1993.github.io
+git clone https://github.com/KhoaThanhBui/khoathanhbui.github.io.git
+cd khoathanhbui.github.io
 ```
 
 ### 2. Install dependencies
@@ -117,10 +117,10 @@ This script runs `npm run build` and uses `gh-pages` to publish the production b
 
 ## 📬 Contact & Connect
 
-* **Portfolio**: [https://khoabui1993.github.io](https://khoabui1993.github.io)
-* **LinkedIn**: [linkedin.com/in/khoa-bui](https://www.linkedin.com/in/khoa-bui)
+* **Portfolio**: [https://khoathanhbui.github.io](https://khoathanhbui.github.io)
+* **LinkedIn**: [linkedin.com/in/khoa-bui-7b7370212](https://www.linkedin.com/in/khoa-bui-7b7370212/)
 * **Email**: [khoathanhbui@gmail.com](mailto:khoathanhbui@gmail.com)
-* **GitHub**: [@KhoaBui1993](https://github.com/KhoaBui1993)
+* **GitHub**: [@KhoaThanhBui](https://github.com/KhoaThanhBui)
 
 ---
 

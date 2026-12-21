@@ -26,10 +26,10 @@ const Footer = () => {
         </ul>
 
         <div className="footer__social">
-          <a href="https://www.linkedin.com/in/khoa-bui" className="footer__social-link" target="_blank" rel="noreferrer" title="LinkedIn">
+          <a href="https://www.linkedin.com/in/khoa-bui-7b7370212/" className="footer__social-link" target="_blank" rel="noreferrer" title="LinkedIn">
             <i className="bx bxl-linkedin"></i>
           </a>
-          <a href="https://github.com/KhoaBui1993" className="footer__social-link" target="_blank" rel="noreferrer" title="GitHub">
+          <a href="https://github.com/KhoaThanhBui" className="footer__social-link" target="_blank" rel="noreferrer" title="GitHub">
             <i className="bx bxl-github"></i>
           </a>
           <a href="mailto:khoathanhbui@gmail.com" className="footer__social-link" target="_blank" rel="noreferrer" title="Email">

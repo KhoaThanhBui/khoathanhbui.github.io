@@ -34,8 +34,8 @@ const Contact = () => {
               <div className="contact__card">
                 <i className="bx bxl-linkedin contact__card-icon"></i>
                 <h4 className="contact__card-title">LinkedIn</h4>
-                <span className="contact__card-data">linkedin.com/in/khoa-bui</span>
-                <a href="https://www.linkedin.com/in/khoa-bui" className="contact__button" target="_blank" rel="noreferrer">
+                <span className="contact__card-data">linkedin.com/in/khoa-bui-7b7370212</span>
+                <a href="https://www.linkedin.com/in/khoa-bui-7b7370212/" className="contact__button" target="_blank" rel="noreferrer">
                   Connect on LinkedIn <i className="bx bx-right-arrow-alt contact__button-icon"></i>
                 </a>
               </div>
